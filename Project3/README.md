@@ -7,3 +7,5 @@
 (squash, merge, rebase, cherry-pick).
 
 Локальная фиксация master перед merge.
+
+Локальная фиксация master перед rebase.
